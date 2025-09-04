@@ -1,6 +1,6 @@
 # 📦 Installation Guide
 
-Complete installation guide for Brainarr v1.0.3. Choose the method that best fits your setup.
+Complete installation guide for Brainarr v1.2.0. Choose the method that best fits your setup.
 
 ## 🐳 **Docker Installation (Recommended)**
 
@@ -73,19 +73,19 @@ docker run -d \
 #### **From GitHub Releases**
 ```bash
 # Download plugin package
-wget https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.net6.0.zip
+wget https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.net6.0.zip
 
 # Or the universal package
-wget https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.zip
+wget https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.zip
 ```
 
 #### **Verify Download (Optional but Recommended)**
 ```bash
 # Download checksum file
-wget https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.zip.sha256
+wget https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.zip.sha256
 
 # Verify integrity
-sha256sum -c Brainarr-v1.0.3.zip.sha256
+sha256sum -c Brainarr-v1.2.0.zip.sha256
 ```
 
 ### **2. Extract to Plugins Directory**
@@ -105,7 +105,7 @@ sha256sum -c Brainarr-v1.0.3.zip.sha256
 mkdir -p /path/to/lidarr/config/plugins/
 
 # Extract Brainarr
-unzip Brainarr-v1.0.3.zip -d /path/to/lidarr/config/plugins/
+unzip Brainarr-v1.2.0.zip -d /path/to/lidarr/config/plugins/
 
 # Verify structure
 ls -la /path/to/lidarr/config/plugins/Brainarr/
@@ -156,7 +156,7 @@ launchctl load ~/Library/LaunchAgents/com.lidarr.Lidarr.plist
 #### **Windows Service Installation**
 ```powershell
 # Download plugin
-Invoke-WebRequest -Uri "https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.zip" -OutFile "Brainarr.zip"
+Invoke-WebRequest -Uri "https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.zip" -OutFile "Brainarr.zip"
 
 # Extract to plugins directory
 $pluginPath = "C:\ProgramData\Lidarr\plugins\Brainarr"
@@ -194,9 +194,9 @@ sudo apt install unzip wget
 
 # Download and install
 cd /tmp
-wget https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.zip
+wget https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.zip
 sudo mkdir -p /var/lib/lidarr/.config/Lidarr/plugins
-sudo unzip Brainarr-v1.0.3.zip -d /var/lib/lidarr/.config/Lidarr/plugins/
+sudo unzip Brainarr-v1.2.0.zip -d /var/lib/lidarr/.config/Lidarr/plugins/
 sudo chown -R lidarr:lidarr /var/lib/lidarr/.config/Lidarr/plugins/
 sudo systemctl restart lidarr
 ```
@@ -207,8 +207,8 @@ sudo systemctl restart lidarr
 sudo dnf install unzip wget
 
 # Download and install
-wget https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.zip
-sudo unzip Brainarr-v1.0.3.zip -d /opt/lidarr/config/plugins/
+wget https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.zip
+sudo unzip Brainarr-v1.2.0.zip -d /opt/lidarr/config/plugins/
 sudo chown -R lidarr:lidarr /opt/lidarr/config/plugins/
 sudo systemctl restart lidarr
 ```
@@ -235,7 +235,7 @@ docker run -d --name lidarr-brainarr \
 ```bash
 # Download plugin
 cd ~/Downloads
-curl -L https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.zip -o Brainarr.zip
+curl -L https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.zip -o Brainarr.zip
 
 # Extract to Lidarr config
 mkdir -p ~/Library/Application\ Support/Lidarr/plugins
@@ -249,7 +249,7 @@ brew services restart lidarr
 ```bash
 # For manually installed Lidarr
 cd ~/Downloads
-curl -L https://github.com/RicherTunes/Brainarr/releases/download/v1.0.3/Brainarr-v1.0.3.zip -o Brainarr.zip
+curl -L https://github.com/RicherTunes/Brainarr/releases/download/v1.2.0/Brainarr-v1.2.0.zip -o Brainarr.zip
 mkdir -p /Applications/Lidarr.app/Contents/config/plugins
 unzip Brainarr.zip -d /Applications/Lidarr.app/Contents/config/plugins/
 
@@ -266,7 +266,7 @@ After installation, verify everything is working:
 1. Open Lidarr web interface
 2. **Settings** → **General** → **Updates**
 3. Scroll to **"Plugins"** section
-4. Should show: `Brainarr v1.0.3` ✅
+4. Should show: `Brainarr v1.2.0` ✅
 
 ### **2. Test Plugin Functionality**
 1. **Settings** → **Import Lists** → **Add** (+)
@@ -330,7 +330,7 @@ Restart-Service -Name "Lidarr" -Force
 # Clean installation
 rm -rf /path/to/lidarr/config/plugins/Brainarr/
 # Re-extract fresh copy
-unzip Brainarr-v1.0.3.zip -d /path/to/lidarr/config/plugins/
+unzip Brainarr-v1.2.0.zip -d /path/to/lidarr/config/plugins/
 ```
 
 ### **Networking Issues**

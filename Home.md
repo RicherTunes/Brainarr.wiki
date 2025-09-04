@@ -25,13 +25,6 @@ Welcome to the comprehensive documentation for Brainarr - a production-ready plu
 - **[[Cloud Providers]]** - OpenAI, Anthropic, Gemini, and 6 others
 - **[[Advanced Settings]]** - Performance tuning and optimization
 - **[[Recommendation Modes]]** - Artist vs. album recommendation strategies
-  
-  **Best Practices**
-  - **[[Settings Best Practices]]** - Opinionated defaults for great results
-  
-  Quick picks:
-  - Library Sampling: Balanced (default); Comprehensive for powerful models (bigger token budgets)
-  - Backfill Strategy: Standard (default); Aggressive to strongly hit targets
 
 ### 💡 **Features & Usage**
 - **[[AI Provider System]]** - Multi-provider architecture with failover
@@ -112,7 +105,7 @@ Brainarr is a sophisticated AI-powered import list plugin for Lidarr that analyz
 
 ## 🔗 **Quick Links**
 
-- **📦 Download**: [Latest Release v1.0.3](https://github.com/RicherTunes/Brainarr/releases/tag/v1.0.3)
+- **📦 Download**: [Latest Release v1.2.0](https://github.com/RicherTunes/Brainarr/releases/tag/v1.2.0)
 - **🐳 Docker**: `ghcr.io/hotio/lidarr:pr-plugins-2.13.3.4692`
 - **🐛 Issues**: [GitHub Issues](https://github.com/RicherTunes/Brainarr/issues)
 - **💬 Discussions**: [Community Forum](https://github.com/RicherTunes/Brainarr/discussions)
