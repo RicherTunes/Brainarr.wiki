@@ -114,7 +114,7 @@ Brainarr is a sophisticated AI-powered import list plugin for Lidarr that analyz
 
 ## 🔗 **Quick Links**
 
-- **📦 Download**: [Latest Release v1.2.1](https://github.com/RicherTunes/Brainarr/releases/tag/v1.2.1)
+- **📦 Download**: [Latest Release v1.0.3](https://github.com/RicherTunes/Brainarr/releases/tag/v1.0.3)
 - **🐳 Docker**: `ghcr.io/hotio/lidarr:pr-plugins-2.13.3.4692`
 - **🐛 Issues**: [GitHub Issues](https://github.com/RicherTunes/Brainarr/issues)
 - **💬 Discussions**: [Community Forum](https://github.com/RicherTunes/Brainarr/discussions)
