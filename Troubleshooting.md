@@ -332,7 +332,7 @@ Automatic Detection:
 
 **Citation Markers (Perplexity):**
 - Automatic removal of `[1]`, `[2]` citation markers
-- No user action needed with v1.0.3+
+- No user action needed with v1.2.1+
 
 **Malformed JSON:**
 ```bash
@@ -756,8 +756,8 @@ sudo systemctl stop lidarr
 rm -rf /var/lib/lidarr/.config/Lidarr/plugins/Brainarr/
 
 # Download fresh copy
-wget https://github.com/RicherTunes/Brainarr/releases/latest/download/Brainarr-v1.0.3.zip
-unzip Brainarr-v1.0.3.zip -d /var/lib/lidarr/.config/Lidarr/plugins/
+wget https://github.com/RicherTunes/Brainarr/releases/latest/download/Brainarr-v1.2.1.zip
+unzip Brainarr-v1.2.1.zip -d /var/lib/lidarr/.config/Lidarr/plugins/
 
 # Fix permissions
 chown -R lidarr:lidarr /var/lib/lidarr/.config/Lidarr/plugins/

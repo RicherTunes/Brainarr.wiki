@@ -558,7 +558,7 @@ grep -A 20 -B 5 "Brainarr" /var/lib/lidarr/.config/Lidarr/config.xml > ~/brainar
 
 ### **Version-Specific Settings**
 
-**Brainarr v1.0.3 Settings:**
+**Brainarr v1.2.1 Settings:**
 - All 9 providers fully supported
 - Enhanced JSON parsing for all cloud providers  
 - Improved deduplication and caching
