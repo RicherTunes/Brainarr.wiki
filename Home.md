@@ -28,17 +28,17 @@ You can install Brainarr directly from Lidarr without downloading a ZIP:
 <!-- PROVIDER_MATRIX_START -->
 | Provider | Type | Status | Notes |
 | --- | --- | --- | --- |
-| LM Studio | Local | ✅ Verified in v1.3.1 | Best local reliability in 1.3.x |
-| Gemini | Cloud | ✅ Verified in v1.3.1 | JSON-friendly responses |
-| Perplexity | Cloud | ✅ Verified in v1.3.1 | Web-aware fallback |
-| Ollama | Local | ✅ Verified in v1.3.1 | Run Brainarr entirely offline |
+| LM Studio | Local | ✅ Verified in v1.6.0 | Best local reliability in 1.3.x |
+| Gemini | Cloud | ✅ Verified in v1.6.0 | JSON-friendly responses |
+| Perplexity | Cloud | ✅ Verified in v1.6.0 | Web-aware fallback |
+| Ollama | Local | ✅ Verified in v1.6.0 | Run Brainarr entirely offline |
 | OpenAI | Cloud | ⚠️ Experimental | JSON schema support; verify rate limits |
 | Anthropic | Cloud | ⚠️ Experimental |  |
 | Groq | Cloud | ⚠️ Experimental | Low-latency batches |
 | DeepSeek | Cloud | ⚠️ Experimental | Budget-friendly option |
 | OpenRouter | Cloud | ⚠️ Experimental | Gateway to many models |
-| Claude Code | Subscription | ✅ Verified in v1.3.2 | Uses local Claude Code CLI credentials (~/.claude/.credentials.json) |
-| OpenAI Codex | Subscription | ✅ Verified in v1.3.2 | Uses local Codex CLI credentials (~/.codex/auth.json) |
+| Claude Code | Subscription | ✅ Verified in v1.6.0 | Uses local Claude Code CLI credentials (~/.claude/.credentials.json) |
+| OpenAI Codex | Subscription | ✅ Verified in v1.6.0 | Uses local Codex CLI credentials (~/.codex/auth.json) |
 <!-- PROVIDER_MATRIX_END -->
 
 If you need to expand a topic, update the repo docs first, then add a short pointer here.
